@@ -1,0 +1,13 @@
+{
+  "name": "claude-ontology-mapper",
+  "version": "1.0.0",
+  "description": "Auto-maps codebase logic for Claude",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  }
+}
